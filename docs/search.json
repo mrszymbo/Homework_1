@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "homework_1.html",
+    "href": "homework_1.html",
+    "title": "Homework 1 - Data Science",
+    "section": "",
+    "text": "1. What do you think being a data scientist is about?\nI think being a data scientist means using data analytics and statistics to identify patterns and information that can be used to solve problems and make decisions.\n2. What differences/similarities do you see between data scientists and statisticians?\nData scientists and statisticians both use data and statistics to answer questions and solve problems. Data scientists usually work with big data (large datasets) and build predictive models, while statisticians analyze smaller data sets and test models and hypotheses.\n3. How do you view yourself in relation to these two areas?\nCurrently, I see myself somewhere in the middle, probably as a data analyst. I have a good understanding of statistics and know how to work with smaller datasets, but I am new to programming and working with big data. I hope to learn more about data science."
+  },
+  {
+    "objectID": "homework_1.html#questions",
+    "href": "homework_1.html#questions",
+    "title": "Homework 1 - Data Science",
+    "section": "",
+    "text": "1. What do you think being a data scientist is about?\nI think being a data scientist means using data analytics and statistics to identify patterns and information that can be used to solve problems and make decisions.\n2. What differences/similarities do you see between data scientists and statisticians?\nData scientists and statisticians both use data and statistics to answer questions and solve problems. Data scientists usually work with big data (large datasets) and build predictive models, while statisticians analyze smaller data sets and test models and hypotheses.\n3. How do you view yourself in relation to these two areas?\nCurrently, I see myself somewhere in the middle, probably as a data analyst. I have a good understanding of statistics and know how to work with smaller datasets, but I am new to programming and working with big data. I hope to learn more about data science."
+  },
+  {
+    "objectID": "homework_1.html#code",
+    "href": "homework_1.html#code",
+    "title": "Homework 1 - Data Science",
+    "section": "Code",
+    "text": "Code\n\ny &lt;- density(iris$Petal.Width)\n\n# determine class of object 'y'\nclass(y)\n\n[1] \"density\"\n\n# determine type of object 'y'\ntypeof(y)\n\n[1] \"list\"\n\n# determine structure of object 'y'\nstr(y)\n\nList of 8\n $ x         : num [1:512] -0.656 -0.648 -0.64 -0.633 -0.625 ...\n $ y         : num [1:512] 0.00161 0.00178 0.00197 0.00217 0.00239 ...\n $ bw        : num 0.252\n $ n         : int 150\n $ old.coords: logi FALSE\n $ call      : language density.default(x = iris$Petal.Width)\n $ data.name : chr \"iris$Petal.Width\"\n $ has.na    : logi FALSE\n - attr(*, \"class\")= chr \"density\"\n\n\n\nPlot of Object ‘y’"
+  }
+]
